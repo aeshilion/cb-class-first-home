@@ -4,7 +4,7 @@
   "slug": "my-first-home-five-fixes",
   "course": {
     "title": "My First Home: Five Fixes",
-    "description": "Five small jobs for your first home. One film, one page and four questions for each job.\n\nThis class has no electric or gas repairs. Read the safety notes under each film before you start. If you rent and are not sure, ask your landlord.\n\nThe woman in the pictures does not exist: the pictures are made with AI, and the voice is computer-generated. Made by EA Projektentwicklung.",
+    "description": "Five small jobs for your first home. Each job has a film in five steps and four questions.\n\nThis class has no electric or gas repairs. Read the safety slide of each job before you start. If you rent and are not sure, ask your landlord.\n\nThe woman in the pictures does not exist: the pictures are made with AI, and the voice is computer-generated. Made by EA Projektentwicklung.",
     "level": "Beginner",
     "tags": [
       "Home",
@@ -19,6 +19,7 @@
     "banner": "assets/class-image.banner.webp",
     "setupRequirements": []
   },
+  "teach": "class.teach",
   "modules": [
     {
       "number": 1,
@@ -33,7 +34,85 @@
       ],
       "slides": [
         {
-          "file": "modules/01-clear-a-blocked-sink/slides/clear-a-blocked-sink.html",
+          "file": "modules/01-clear-a-blocked-sink/slides/01-problem.html",
+          "sources": [
+            {
+              "title": "Bob Vila: slow sink drain",
+              "url": "https://www.bobvila.com/articles/slow-sink-drain/"
+            },
+            {
+              "title": "Family Handyman: clogged sink drains",
+              "url": "https://www.familyhandyman.com/project/how-to-clear-clogged-sink-drains/"
+            }
+          ]
+        },
+        {
+          "file": "modules/01-clear-a-blocked-sink/slides/02-safety.html",
+          "sources": [
+            {
+              "title": "Bob Vila: slow sink drain",
+              "url": "https://www.bobvila.com/articles/slow-sink-drain/"
+            },
+            {
+              "title": "Family Handyman: clogged sink drains",
+              "url": "https://www.familyhandyman.com/project/how-to-clear-clogged-sink-drains/"
+            }
+          ]
+        },
+        {
+          "file": "modules/01-clear-a-blocked-sink/slides/03-step-1.html",
+          "sources": [
+            {
+              "title": "Bob Vila: slow sink drain",
+              "url": "https://www.bobvila.com/articles/slow-sink-drain/"
+            },
+            {
+              "title": "Family Handyman: clogged sink drains",
+              "url": "https://www.familyhandyman.com/project/how-to-clear-clogged-sink-drains/"
+            }
+          ]
+        },
+        {
+          "file": "modules/01-clear-a-blocked-sink/slides/04-step-2.html",
+          "sources": [
+            {
+              "title": "Bob Vila: slow sink drain",
+              "url": "https://www.bobvila.com/articles/slow-sink-drain/"
+            },
+            {
+              "title": "Family Handyman: clogged sink drains",
+              "url": "https://www.familyhandyman.com/project/how-to-clear-clogged-sink-drains/"
+            }
+          ]
+        },
+        {
+          "file": "modules/01-clear-a-blocked-sink/slides/05-step-3.html",
+          "sources": [
+            {
+              "title": "Bob Vila: slow sink drain",
+              "url": "https://www.bobvila.com/articles/slow-sink-drain/"
+            },
+            {
+              "title": "Family Handyman: clogged sink drains",
+              "url": "https://www.familyhandyman.com/project/how-to-clear-clogged-sink-drains/"
+            }
+          ]
+        },
+        {
+          "file": "modules/01-clear-a-blocked-sink/slides/06-step-4.html",
+          "sources": [
+            {
+              "title": "Bob Vila: slow sink drain",
+              "url": "https://www.bobvila.com/articles/slow-sink-drain/"
+            },
+            {
+              "title": "Family Handyman: clogged sink drains",
+              "url": "https://www.familyhandyman.com/project/how-to-clear-clogged-sink-drains/"
+            }
+          ]
+        },
+        {
+          "file": "modules/01-clear-a-blocked-sink/slides/07-step-5.html",
           "sources": [
             {
               "title": "Bob Vila: slow sink drain",
@@ -47,7 +126,13 @@
         }
       ],
       "narration": [
-        "modules/01-clear-a-blocked-sink/slides/clear-a-blocked-sink.md"
+        "modules/01-clear-a-blocked-sink/slides/01-problem.md",
+        "modules/01-clear-a-blocked-sink/slides/02-safety.md",
+        "modules/01-clear-a-blocked-sink/slides/03-step-1.md",
+        "modules/01-clear-a-blocked-sink/slides/04-step-2.md",
+        "modules/01-clear-a-blocked-sink/slides/05-step-3.md",
+        "modules/01-clear-a-blocked-sink/slides/06-step-4.md",
+        "modules/01-clear-a-blocked-sink/slides/07-step-5.md"
       ],
       "demos": [],
       "instructions": [
@@ -73,7 +158,85 @@
       ],
       "slides": [
         {
-          "file": "modules/02-bleed-a-radiator/slides/bleed-a-radiator.html",
+          "file": "modules/02-bleed-a-radiator/slides/01-problem.html",
+          "sources": [
+            {
+              "title": "Vaillant: how to bleed a radiator",
+              "url": "https://www.vaillant.co.uk/advice/heating-tips/home-advice/how-to-bleed-a-radiator/"
+            },
+            {
+              "title": "Worcester Bosch: how to bleed a radiator",
+              "url": "https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/home-heating-faqs/how-to-bleed-a-radiator"
+            }
+          ]
+        },
+        {
+          "file": "modules/02-bleed-a-radiator/slides/02-safety.html",
+          "sources": [
+            {
+              "title": "Vaillant: how to bleed a radiator",
+              "url": "https://www.vaillant.co.uk/advice/heating-tips/home-advice/how-to-bleed-a-radiator/"
+            },
+            {
+              "title": "Worcester Bosch: how to bleed a radiator",
+              "url": "https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/home-heating-faqs/how-to-bleed-a-radiator"
+            }
+          ]
+        },
+        {
+          "file": "modules/02-bleed-a-radiator/slides/03-step-1.html",
+          "sources": [
+            {
+              "title": "Vaillant: how to bleed a radiator",
+              "url": "https://www.vaillant.co.uk/advice/heating-tips/home-advice/how-to-bleed-a-radiator/"
+            },
+            {
+              "title": "Worcester Bosch: how to bleed a radiator",
+              "url": "https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/home-heating-faqs/how-to-bleed-a-radiator"
+            }
+          ]
+        },
+        {
+          "file": "modules/02-bleed-a-radiator/slides/04-step-2.html",
+          "sources": [
+            {
+              "title": "Vaillant: how to bleed a radiator",
+              "url": "https://www.vaillant.co.uk/advice/heating-tips/home-advice/how-to-bleed-a-radiator/"
+            },
+            {
+              "title": "Worcester Bosch: how to bleed a radiator",
+              "url": "https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/home-heating-faqs/how-to-bleed-a-radiator"
+            }
+          ]
+        },
+        {
+          "file": "modules/02-bleed-a-radiator/slides/05-step-3.html",
+          "sources": [
+            {
+              "title": "Vaillant: how to bleed a radiator",
+              "url": "https://www.vaillant.co.uk/advice/heating-tips/home-advice/how-to-bleed-a-radiator/"
+            },
+            {
+              "title": "Worcester Bosch: how to bleed a radiator",
+              "url": "https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/home-heating-faqs/how-to-bleed-a-radiator"
+            }
+          ]
+        },
+        {
+          "file": "modules/02-bleed-a-radiator/slides/06-step-4.html",
+          "sources": [
+            {
+              "title": "Vaillant: how to bleed a radiator",
+              "url": "https://www.vaillant.co.uk/advice/heating-tips/home-advice/how-to-bleed-a-radiator/"
+            },
+            {
+              "title": "Worcester Bosch: how to bleed a radiator",
+              "url": "https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/home-heating-faqs/how-to-bleed-a-radiator"
+            }
+          ]
+        },
+        {
+          "file": "modules/02-bleed-a-radiator/slides/07-step-5.html",
           "sources": [
             {
               "title": "Vaillant: how to bleed a radiator",
@@ -87,7 +250,13 @@
         }
       ],
       "narration": [
-        "modules/02-bleed-a-radiator/slides/bleed-a-radiator.md"
+        "modules/02-bleed-a-radiator/slides/01-problem.md",
+        "modules/02-bleed-a-radiator/slides/02-safety.md",
+        "modules/02-bleed-a-radiator/slides/03-step-1.md",
+        "modules/02-bleed-a-radiator/slides/04-step-2.md",
+        "modules/02-bleed-a-radiator/slides/05-step-3.md",
+        "modules/02-bleed-a-radiator/slides/06-step-4.md",
+        "modules/02-bleed-a-radiator/slides/07-step-5.md"
       ],
       "demos": [],
       "instructions": [
@@ -113,7 +282,85 @@
       ],
       "slides": [
         {
-          "file": "modules/03-stop-a-dripping-tap/slides/stop-a-dripping-tap.html",
+          "file": "modules/03-stop-a-dripping-tap/slides/01-problem.html",
+          "sources": [
+            {
+              "title": "Places for People: repair a dripping tap",
+              "url": "https://www.placesforpeople.co.uk/helpful-guides-tips/my-place-blog/how-to-repair-a-dripping-tap/"
+            },
+            {
+              "title": "Victorian Plumbing: change a tap washer",
+              "url": "https://www.victorianplumbing.co.uk/bathroom-ideas-and-inspiration/how-to-change-a-tap-washer"
+            }
+          ]
+        },
+        {
+          "file": "modules/03-stop-a-dripping-tap/slides/02-safety.html",
+          "sources": [
+            {
+              "title": "Places for People: repair a dripping tap",
+              "url": "https://www.placesforpeople.co.uk/helpful-guides-tips/my-place-blog/how-to-repair-a-dripping-tap/"
+            },
+            {
+              "title": "Victorian Plumbing: change a tap washer",
+              "url": "https://www.victorianplumbing.co.uk/bathroom-ideas-and-inspiration/how-to-change-a-tap-washer"
+            }
+          ]
+        },
+        {
+          "file": "modules/03-stop-a-dripping-tap/slides/03-step-1.html",
+          "sources": [
+            {
+              "title": "Places for People: repair a dripping tap",
+              "url": "https://www.placesforpeople.co.uk/helpful-guides-tips/my-place-blog/how-to-repair-a-dripping-tap/"
+            },
+            {
+              "title": "Victorian Plumbing: change a tap washer",
+              "url": "https://www.victorianplumbing.co.uk/bathroom-ideas-and-inspiration/how-to-change-a-tap-washer"
+            }
+          ]
+        },
+        {
+          "file": "modules/03-stop-a-dripping-tap/slides/04-step-2.html",
+          "sources": [
+            {
+              "title": "Places for People: repair a dripping tap",
+              "url": "https://www.placesforpeople.co.uk/helpful-guides-tips/my-place-blog/how-to-repair-a-dripping-tap/"
+            },
+            {
+              "title": "Victorian Plumbing: change a tap washer",
+              "url": "https://www.victorianplumbing.co.uk/bathroom-ideas-and-inspiration/how-to-change-a-tap-washer"
+            }
+          ]
+        },
+        {
+          "file": "modules/03-stop-a-dripping-tap/slides/05-step-3.html",
+          "sources": [
+            {
+              "title": "Places for People: repair a dripping tap",
+              "url": "https://www.placesforpeople.co.uk/helpful-guides-tips/my-place-blog/how-to-repair-a-dripping-tap/"
+            },
+            {
+              "title": "Victorian Plumbing: change a tap washer",
+              "url": "https://www.victorianplumbing.co.uk/bathroom-ideas-and-inspiration/how-to-change-a-tap-washer"
+            }
+          ]
+        },
+        {
+          "file": "modules/03-stop-a-dripping-tap/slides/06-step-4.html",
+          "sources": [
+            {
+              "title": "Places for People: repair a dripping tap",
+              "url": "https://www.placesforpeople.co.uk/helpful-guides-tips/my-place-blog/how-to-repair-a-dripping-tap/"
+            },
+            {
+              "title": "Victorian Plumbing: change a tap washer",
+              "url": "https://www.victorianplumbing.co.uk/bathroom-ideas-and-inspiration/how-to-change-a-tap-washer"
+            }
+          ]
+        },
+        {
+          "file": "modules/03-stop-a-dripping-tap/slides/07-step-5.html",
           "sources": [
             {
               "title": "Places for People: repair a dripping tap",
@@ -127,7 +374,13 @@
         }
       ],
       "narration": [
-        "modules/03-stop-a-dripping-tap/slides/stop-a-dripping-tap.md"
+        "modules/03-stop-a-dripping-tap/slides/01-problem.md",
+        "modules/03-stop-a-dripping-tap/slides/02-safety.md",
+        "modules/03-stop-a-dripping-tap/slides/03-step-1.md",
+        "modules/03-stop-a-dripping-tap/slides/04-step-2.md",
+        "modules/03-stop-a-dripping-tap/slides/05-step-3.md",
+        "modules/03-stop-a-dripping-tap/slides/06-step-4.md",
+        "modules/03-stop-a-dripping-tap/slides/07-step-5.md"
       ],
       "demos": [],
       "instructions": [
@@ -153,7 +406,85 @@
       ],
       "slides": [
         {
-          "file": "modules/04-hang-a-shelf/slides/hang-a-shelf.html",
+          "file": "modules/04-hang-a-shelf/slides/01-problem.html",
+          "sources": [
+            {
+              "title": "Toolstation: how to fit wall plugs",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-fit-wall-plugs"
+            },
+            {
+              "title": "Homebuilding: avoid drilling into wires",
+              "url": "https://www.homebuilding.co.uk/advice/how-to-avoid-drilling-into-wires"
+            }
+          ]
+        },
+        {
+          "file": "modules/04-hang-a-shelf/slides/02-safety.html",
+          "sources": [
+            {
+              "title": "Toolstation: how to fit wall plugs",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-fit-wall-plugs"
+            },
+            {
+              "title": "Homebuilding: avoid drilling into wires",
+              "url": "https://www.homebuilding.co.uk/advice/how-to-avoid-drilling-into-wires"
+            }
+          ]
+        },
+        {
+          "file": "modules/04-hang-a-shelf/slides/03-step-1.html",
+          "sources": [
+            {
+              "title": "Toolstation: how to fit wall plugs",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-fit-wall-plugs"
+            },
+            {
+              "title": "Homebuilding: avoid drilling into wires",
+              "url": "https://www.homebuilding.co.uk/advice/how-to-avoid-drilling-into-wires"
+            }
+          ]
+        },
+        {
+          "file": "modules/04-hang-a-shelf/slides/04-step-2.html",
+          "sources": [
+            {
+              "title": "Toolstation: how to fit wall plugs",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-fit-wall-plugs"
+            },
+            {
+              "title": "Homebuilding: avoid drilling into wires",
+              "url": "https://www.homebuilding.co.uk/advice/how-to-avoid-drilling-into-wires"
+            }
+          ]
+        },
+        {
+          "file": "modules/04-hang-a-shelf/slides/05-step-3.html",
+          "sources": [
+            {
+              "title": "Toolstation: how to fit wall plugs",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-fit-wall-plugs"
+            },
+            {
+              "title": "Homebuilding: avoid drilling into wires",
+              "url": "https://www.homebuilding.co.uk/advice/how-to-avoid-drilling-into-wires"
+            }
+          ]
+        },
+        {
+          "file": "modules/04-hang-a-shelf/slides/06-step-4.html",
+          "sources": [
+            {
+              "title": "Toolstation: how to fit wall plugs",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-fit-wall-plugs"
+            },
+            {
+              "title": "Homebuilding: avoid drilling into wires",
+              "url": "https://www.homebuilding.co.uk/advice/how-to-avoid-drilling-into-wires"
+            }
+          ]
+        },
+        {
+          "file": "modules/04-hang-a-shelf/slides/07-step-5.html",
           "sources": [
             {
               "title": "Toolstation: how to fit wall plugs",
@@ -167,7 +498,13 @@
         }
       ],
       "narration": [
-        "modules/04-hang-a-shelf/slides/hang-a-shelf.md"
+        "modules/04-hang-a-shelf/slides/01-problem.md",
+        "modules/04-hang-a-shelf/slides/02-safety.md",
+        "modules/04-hang-a-shelf/slides/03-step-1.md",
+        "modules/04-hang-a-shelf/slides/04-step-2.md",
+        "modules/04-hang-a-shelf/slides/05-step-3.md",
+        "modules/04-hang-a-shelf/slides/06-step-4.md",
+        "modules/04-hang-a-shelf/slides/07-step-5.md"
       ],
       "demos": [],
       "instructions": [
@@ -193,7 +530,85 @@
       ],
       "slides": [
         {
-          "file": "modules/05-renew-a-silicone-joint/slides/renew-a-silicone-joint.html",
+          "file": "modules/05-renew-a-silicone-joint/slides/01-problem.html",
+          "sources": [
+            {
+              "title": "Toolstation: remove silicone sealant",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-remove-silicone-sealant"
+            },
+            {
+              "title": "This Old House: how to caulk a bathtub",
+              "url": "https://www.thisoldhouse.com/bathrooms/how-to-caulk-a-bathtub"
+            }
+          ]
+        },
+        {
+          "file": "modules/05-renew-a-silicone-joint/slides/02-safety.html",
+          "sources": [
+            {
+              "title": "Toolstation: remove silicone sealant",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-remove-silicone-sealant"
+            },
+            {
+              "title": "This Old House: how to caulk a bathtub",
+              "url": "https://www.thisoldhouse.com/bathrooms/how-to-caulk-a-bathtub"
+            }
+          ]
+        },
+        {
+          "file": "modules/05-renew-a-silicone-joint/slides/03-step-1.html",
+          "sources": [
+            {
+              "title": "Toolstation: remove silicone sealant",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-remove-silicone-sealant"
+            },
+            {
+              "title": "This Old House: how to caulk a bathtub",
+              "url": "https://www.thisoldhouse.com/bathrooms/how-to-caulk-a-bathtub"
+            }
+          ]
+        },
+        {
+          "file": "modules/05-renew-a-silicone-joint/slides/04-step-2.html",
+          "sources": [
+            {
+              "title": "Toolstation: remove silicone sealant",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-remove-silicone-sealant"
+            },
+            {
+              "title": "This Old House: how to caulk a bathtub",
+              "url": "https://www.thisoldhouse.com/bathrooms/how-to-caulk-a-bathtub"
+            }
+          ]
+        },
+        {
+          "file": "modules/05-renew-a-silicone-joint/slides/05-step-3.html",
+          "sources": [
+            {
+              "title": "Toolstation: remove silicone sealant",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-remove-silicone-sealant"
+            },
+            {
+              "title": "This Old House: how to caulk a bathtub",
+              "url": "https://www.thisoldhouse.com/bathrooms/how-to-caulk-a-bathtub"
+            }
+          ]
+        },
+        {
+          "file": "modules/05-renew-a-silicone-joint/slides/06-step-4.html",
+          "sources": [
+            {
+              "title": "Toolstation: remove silicone sealant",
+              "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-remove-silicone-sealant"
+            },
+            {
+              "title": "This Old House: how to caulk a bathtub",
+              "url": "https://www.thisoldhouse.com/bathrooms/how-to-caulk-a-bathtub"
+            }
+          ]
+        },
+        {
+          "file": "modules/05-renew-a-silicone-joint/slides/07-step-5.html",
           "sources": [
             {
               "title": "Toolstation: remove silicone sealant",
@@ -207,7 +622,13 @@
         }
       ],
       "narration": [
-        "modules/05-renew-a-silicone-joint/slides/renew-a-silicone-joint.md"
+        "modules/05-renew-a-silicone-joint/slides/01-problem.md",
+        "modules/05-renew-a-silicone-joint/slides/02-safety.md",
+        "modules/05-renew-a-silicone-joint/slides/03-step-1.md",
+        "modules/05-renew-a-silicone-joint/slides/04-step-2.md",
+        "modules/05-renew-a-silicone-joint/slides/05-step-3.md",
+        "modules/05-renew-a-silicone-joint/slides/06-step-4.md",
+        "modules/05-renew-a-silicone-joint/slides/07-step-5.md"
       ],
       "demos": [],
       "instructions": [

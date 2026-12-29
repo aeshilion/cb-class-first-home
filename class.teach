@@ -1,0 +1,822 @@
+{
+  "schema": "teach/1",
+  "course": {
+    "title": "My First Home: Five Fixes"
+  },
+  "modules": [
+    {
+      "id": "01-clear-a-blocked-sink",
+      "number": 1,
+      "title": "Clear a blocked sink",
+      "transcript": "modules/01-clear-a-blocked-sink/transcript.md",
+      "videos": [
+        {
+          "title": "The problem",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 3.3
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/01-clear-a-blocked-sink/slides/01-problem.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "Safety first",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 4.8
+            },
+            {
+              "start": 8.49
+            },
+            {
+              "start": 10.34
+            },
+            {
+              "start": 20.31
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/01-clear-a-blocked-sink/slides/02-safety.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "1. Place a bucket",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.61
+            },
+            {
+              "start": 4.84
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/01-clear-a-blocked-sink/slides/03-step-1.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "2. Loosen both nuts",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.19
+            },
+            {
+              "start": 6.67
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/01-clear-a-blocked-sink/slides/04-step-2.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "3. Empty the bend",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.27
+            },
+            {
+              "start": 5.1
+            },
+            {
+              "start": 7.65
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/01-clear-a-blocked-sink/slides/05-step-3.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "4. Put the clean bend back",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.51
+            },
+            {
+              "start": 7.53
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/01-clear-a-blocked-sink/slides/06-step-4.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "5. Test it",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.16
+            },
+            {
+              "start": 6.08
+            },
+            {
+              "start": 8.4
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/01-clear-a-blocked-sink/slides/07-step-5.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-bleed-a-radiator",
+      "number": 2,
+      "title": "Bleed a radiator",
+      "transcript": "modules/02-bleed-a-radiator/transcript.md",
+      "videos": [
+        {
+          "title": "The problem",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 3.3
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/02-bleed-a-radiator/slides/01-problem.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "Safety first",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 4.35
+            },
+            {
+              "start": 13.39
+            },
+            {
+              "start": 19.09
+            },
+            {
+              "start": 22.77
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/02-bleed-a-radiator/slides/02-safety.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "1. Let it cool",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.23
+            },
+            {
+              "start": 4.44
+            },
+            {
+              "start": 5.93
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/02-bleed-a-radiator/slides/03-step-1.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "2. Hold a cup under the vent",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.62
+            },
+            {
+              "start": 5.27
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/02-bleed-a-radiator/slides/04-step-2.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "3. Open the vent",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.35
+            },
+            {
+              "start": 6.76
+            },
+            {
+              "start": 9.2
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/02-bleed-a-radiator/slides/05-step-3.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "4. Close the vent",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.34
+            },
+            {
+              "start": 4.57
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/02-bleed-a-radiator/slides/06-step-4.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "5. Check the heat",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.8
+            },
+            {
+              "start": 4.68
+            },
+            {
+              "start": 7.91
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/02-bleed-a-radiator/slides/07-step-5.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-stop-a-dripping-tap",
+      "number": 3,
+      "title": "Stop a dripping tap",
+      "transcript": "modules/03-stop-a-dripping-tap/transcript.md",
+      "videos": [
+        {
+          "title": "The problem",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 3.3
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/03-stop-a-dripping-tap/slides/01-problem.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "Safety first",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 4.73
+            },
+            {
+              "start": 9.83
+            },
+            {
+              "start": 15.29
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/03-stop-a-dripping-tap/slides/02-safety.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "1. Turn off the water",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.09
+            },
+            {
+              "start": 6.93
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/03-stop-a-dripping-tap/slides/03-step-1.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "2. Take off the handle",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.51
+            },
+            {
+              "start": 4.52
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/03-stop-a-dripping-tap/slides/04-step-2.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "3. Unscrew the valve top",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.36
+            },
+            {
+              "start": 5.43
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/03-stop-a-dripping-tap/slides/05-step-3.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "4. Change the washer",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.28
+            },
+            {
+              "start": 4.86
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/03-stop-a-dripping-tap/slides/06-step-4.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "5. Put it back and test",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 2.34
+            },
+            {
+              "start": 11.37
+            },
+            {
+              "start": 13.04
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/03-stop-a-dripping-tap/slides/07-step-5.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-hang-a-shelf",
+      "number": 4,
+      "title": "Hang a shelf",
+      "transcript": "modules/04-hang-a-shelf/transcript.md",
+      "videos": [
+        {
+          "title": "The problem",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 3.3
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/04-hang-a-shelf/slides/01-problem.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "Safety first",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 4.67
+            },
+            {
+              "start": 11.14
+            },
+            {
+              "start": 15.09
+            },
+            {
+              "start": 25.51
+            },
+            {
+              "start": 32.69
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/04-hang-a-shelf/slides/02-safety.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "1. Check the wall",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.38
+            },
+            {
+              "start": 6.05
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/04-hang-a-shelf/slides/03-step-1.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "2. Drill the hole",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.11
+            },
+            {
+              "start": 8.47
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/04-hang-a-shelf/slides/04-step-2.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "3. Push in the plug",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.91
+            },
+            {
+              "start": 6.06
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/04-hang-a-shelf/slides/05-step-3.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "4. Screw on the bracket",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.43
+            },
+            {
+              "start": 6.2
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/04-hang-a-shelf/slides/06-step-4.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "5. Put on the board",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.58
+            },
+            {
+              "start": 6.58
+            },
+            {
+              "start": 8.16
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/04-hang-a-shelf/slides/07-step-5.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-renew-a-silicone-joint",
+      "number": 5,
+      "title": "Renew a silicone joint",
+      "transcript": "modules/05-renew-a-silicone-joint/transcript.md",
+      "videos": [
+        {
+          "title": "The problem",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 3.3
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/05-renew-a-silicone-joint/slides/01-problem.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "Safety first",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 4.77
+            },
+            {
+              "start": 7.71
+            },
+            {
+              "start": 15.42
+            },
+            {
+              "start": 20.92
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/05-renew-a-silicone-joint/slides/02-safety.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "1. Cut out the old joint",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.64
+            },
+            {
+              "start": 7.27
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/05-renew-a-silicone-joint/slides/03-step-1.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "2. Clean and dry the gap",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.96
+            },
+            {
+              "start": 4.76
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/05-renew-a-silicone-joint/slides/04-step-2.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "3. Fill the gap",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.21
+            },
+            {
+              "start": 6.27
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/05-renew-a-silicone-joint/slides/05-step-3.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "4. Smooth the joint",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.04
+            },
+            {
+              "start": 4.8
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/05-renew-a-silicone-joint/slides/06-step-4.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        },
+        {
+          "title": "5. Keep it dry",
+          "paragraphs": [
+            {
+              "start": 0
+            },
+            {
+              "start": 1.93
+            },
+            {
+              "start": 6.96
+            },
+            {
+              "start": 8.9
+            }
+          ],
+          "slides": [
+            {
+              "file": "modules/05-renew-a-silicone-joint/slides/07-step-5.html",
+              "paragraph": 0,
+              "frac": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
