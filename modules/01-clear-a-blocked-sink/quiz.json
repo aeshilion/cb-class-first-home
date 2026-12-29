@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "There is drain cleaner in the blocked pipe. What do you do?",
+    "options": [
+      "Open the bend with gloves on",
+      "Push it through with a plunger",
+      "Leave it closed and call a plumber",
+      "Add more cleaner and then wait"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gloves do not make it safe to open. Tell the plumber which cleaner it is."
+  },
+  {
+    "kind": "Final",
+    "questionText": "What do you do before you loosen the nuts?",
+    "options": [
+      "Put a bucket under the bend",
+      "Run the tap for one minute",
+      "Pour cleaner into the sink",
+      "Brush the outside of the bend"
+    ],
+    "correctIndex": 0,
+    "explanation": "The water in the basin and the bend needs a place to go."
+  },
+  {
+    "kind": "Final",
+    "questionText": "What goes back with the bend when you push it up?",
+    "options": [
+      "One washer, at the wall end",
+      "No washers, if nuts are tight",
+      "Paper around both of the nuts",
+      "Both washers, in their places"
+    ],
+    "correctIndex": 3,
+    "explanation": "The washers were in the joints before. Look how they sit before you take them out."
+  },
+  {
+    "kind": "Final",
+    "questionText": "How do you test the sink at the end?",
+    "options": [
+      "Pull the bend to see if it moves",
+      "Run water, hold paper under nuts",
+      "Look at the basin while it is dry",
+      "Tighten both nuts until they stop"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wet paper shows a leak at a nut."
+  }
+]

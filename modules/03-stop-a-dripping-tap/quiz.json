@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "What is the first thing to do?",
+    "options": [
+      "Unscrew the top part of the tap",
+      "Take both handles off the tap",
+      "Turn both handles very hard",
+      "Close the valves under the sink"
+    ],
+    "correctIndex": 3,
+    "explanation": "Without this, water can come out when you open the tap up."
+  },
+  {
+    "kind": "Final",
+    "questionText": "A valve under the sink will not close. What now?",
+    "options": [
+      "Force it with a spanner",
+      "Stop and call a plumber",
+      "Open the tap and go on",
+      "Work fast with a bucket"
+    ],
+    "correctIndex": 1,
+    "explanation": "Do not force it. Do not open the tap up while water is still on."
+  },
+  {
+    "kind": "Final",
+    "questionText": "Which new washer do you use?",
+    "options": [
+      "One a little bigger",
+      "Any soft rubber one",
+      "One of the same size",
+      "One a little thicker"
+    ],
+    "correctIndex": 2,
+    "explanation": "The new washer must match the old one in size."
+  },
+  {
+    "kind": "Final",
+    "questionText": "Which tap usually has a cartridge instead of a washer?",
+    "options": [
+      "A tap with one lever",
+      "A tap with two handles",
+      "Any tap in the kitchen",
+      "Every tap that drips"
+    ],
+    "correctIndex": 0,
+    "explanation": "A tap with one lever is built differently: it usually has a cartridge."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "What do you do with the old silicone?",
+    "options": [
+      "Fill over the top",
+      "Remove all of it",
+      "Cut out only mould",
+      "Soften it with water"
+    ],
+    "correctIndex": 1,
+    "explanation": "New silicone does not stick well to old bits."
+  },
+  {
+    "kind": "Final",
+    "questionText": "How must the gap be before you fill it?",
+    "options": [
+      "Clean, free of grease and dry",
+      "Clean and still a little wet",
+      "Dry, with a thin film of soap",
+      "Rough, with some old silicone"
+    ],
+    "correctIndex": 0,
+    "explanation": "The silicone needs a clean, dry surface to hold."
+  },
+  {
+    "kind": "Final",
+    "questionText": "When do you smooth the new joint?",
+    "options": [
+      "After it feels dry on top",
+      "On the next day, with water",
+      "Only if you can see holes",
+      "Right away, while it is soft"
+    ],
+    "correctIndex": 3,
+    "explanation": "Silicone soon forms a skin. After that it no longer smooths well."
+  },
+  {
+    "kind": "Final",
+    "questionText": "When may the new joint get wet?",
+    "options": [
+      "As soon as the top feels dry",
+      "Right after you smooth it",
+      "After the time on the tube",
+      "After one hour, on any product"
+    ],
+    "correctIndex": 2,
+    "explanation": "Curing times differ from product to product."
+  }
+]

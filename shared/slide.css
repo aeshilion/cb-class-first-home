@@ -1,0 +1,5 @@
+/* The stage is 1280 x 720. The film fills it; its title picture carries the heading. */
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1280px; height: 720px; overflow: hidden; background: #c39b72; }
+video { width: 1280px; height: 720px; object-fit: cover; display: block; }
+h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

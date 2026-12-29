@@ -1,0 +1,296 @@
+[
+  {
+    "id": "01-clear-a-blocked-sink",
+    "title": "Clear a blocked sink",
+    "films": [
+      {
+        "name": "clear-a-blocked-sink",
+        "title": "Clear a blocked sink",
+        "source": "film1/seite/film.mp4",
+        "line": "The clog sits in the bend below the sink.",
+        "alt": "A woman takes the bend under a sink apart, cleans it and puts it back.",
+        "care": [
+          "This class has no electric or gas repairs. Do not work on them.",
+          "Do not use the tap while the bend is open.",
+          "Wear gloves and safety glasses.",
+          "Is there drain cleaner in the pipe? Then do not open it and do not use a plunger. Call a plumber and say which cleaner it is.",
+          "If you rent and are not sure, ask your landlord first."
+        ],
+        "description": "Water stays in the basin. Hair and soap can block the bend below. The water that stays in the bend keeps drain smells out.",
+        "steps": [
+          {
+            "title": "Place a bucket",
+            "say": "Keep the tap off. Slide a bucket under the bend.",
+            "done": "The bucket stands right under the bend."
+          },
+          {
+            "title": "Loosen both nuts",
+            "say": "Loosen both nuts by hand. Let the water run into the bucket. A metal nut may need pliers, with a cloth in between.",
+            "done": "Both nuts are loose and the basin is empty."
+          },
+          {
+            "title": "Empty the bend",
+            "say": "Look how the washers sit. Pull the bend straight down. Tip it over the bucket.",
+            "done": "The clog is out: hair and soap."
+          },
+          {
+            "title": "Put the clean bend back",
+            "say": "Brush the bend clean. Push the bend back up, with both washers in place. Use a new washer if one is worn. Tighten the nuts by hand first.",
+            "done": "Both nuts are hand-tight."
+          },
+          {
+            "title": "Test it",
+            "say": "Run the water. Hold dry paper under each nut. If a nut drips, tighten it a little.",
+            "done": "The water drains and the paper stays dry."
+          }
+        ],
+        "note": "Call a plumber or your landlord if several drains are blocked, if the sink is still blocked afterwards, or if a pipe or the wall connection is damaged.",
+        "sources": [
+          {
+            "title": "Bob Vila: slow sink drain",
+            "url": "https://www.bobvila.com/articles/slow-sink-drain/"
+          },
+          {
+            "title": "Family Handyman: clogged sink drains",
+            "url": "https://www.familyhandyman.com/project/how-to-clear-clogged-sink-drains/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-bleed-a-radiator",
+    "title": "Bleed a radiator",
+    "films": [
+      {
+        "name": "bleed-a-radiator",
+        "title": "Bleed a radiator",
+        "source": "film2/seite/film.mp4",
+        "line": "Cold at the top and warm below can mean trapped air.",
+        "alt": "A woman holds a cup under the small valve of a radiator and lets the air out with a key.",
+        "care": [
+          "This class has no electric or gas repairs. Do not work on them.",
+          "Water from the radiator can be very hot. Turn the heating off if you can, and let the radiator cool down. This can take about an hour.",
+          "In a building with shared heating, do not switch off the pump or the main heating yourself.",
+          "Wear gloves. Never take the vent screw all the way out.",
+          "Ask your landlord before you start."
+        ],
+        "description": "Air collects at the top of a radiator. Signs are a cold top with a warm bottom, or a gurgling sound.",
+        "steps": [
+          {
+            "title": "Let it cool",
+            "say": "Turn the heating off if you can. Wait until the radiator is cool.",
+            "done": "The radiator is cool."
+          },
+          {
+            "title": "Hold a cup under the vent",
+            "say": "The vent is the small valve at the top. Hold a cup and a cloth right under it.",
+            "done": "The cup is under the vent."
+          },
+          {
+            "title": "Open the vent",
+            "say": "Put the key on. Turn it slowly to the left, half a turn at most. Let the air hiss out.",
+            "done": "The air is out. Only water comes."
+          },
+          {
+            "title": "Close the vent",
+            "say": "As soon as only water comes, turn the key to the right.",
+            "done": "The vent does not drip."
+          },
+          {
+            "title": "Check the heat",
+            "say": "Turn the heating back on. Feel the top.",
+            "done": "The radiator is warm right up to the top."
+          }
+        ],
+        "note": "The pressure in the heating system can fall after this. Tell your landlord. Do not refill the system yourself. Call your landlord too if the radiator stays cold or the air keeps coming back.",
+        "sources": [
+          {
+            "title": "Vaillant: how to bleed a radiator",
+            "url": "https://www.vaillant.co.uk/advice/heating-tips/home-advice/how-to-bleed-a-radiator/"
+          },
+          {
+            "title": "Worcester Bosch: how to bleed a radiator",
+            "url": "https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/home-heating-faqs/how-to-bleed-a-radiator"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03-stop-a-dripping-tap",
+    "title": "Stop a dripping tap",
+    "films": [
+      {
+        "name": "stop-a-dripping-tap",
+        "title": "Stop a dripping tap",
+        "source": "film3/seite/film.mp4",
+        "line": "A worn rubber washer is a common reason for a drip.",
+        "alt": "A woman turns off the water under a sink and changes the washer of a tap with two handles.",
+        "care": [
+          "This class has no electric or gas repairs. Do not work on them.",
+          "Turn off the water first, at the valves under the sink, hot and cold.",
+          "If a valve will not close, do not force it. Stop and call a plumber.",
+          "If you rent and are not sure, ask your landlord first."
+        ],
+        "description": "This is for a tap with two handles and rubber washers. A tap with one lever usually has a cartridge. Some taps have ceramic parts and no rubber washer.",
+        "steps": [
+          {
+            "title": "Turn off the water",
+            "say": "Close the small valve under the sink. If there are two, close both. Open the tap until no more water comes. Put the plug in, so no part falls down the drain.",
+            "done": "No water comes."
+          },
+          {
+            "title": "Take off the handle",
+            "say": "Lift off the cap. Undo the screw and pull off the handle.",
+            "done": "The handle is off."
+          },
+          {
+            "title": "Unscrew the valve top",
+            "say": "Hold the tap still. Turn the valve top to the left with a wrench and lift it out.",
+            "done": "The valve top is out."
+          },
+          {
+            "title": "Change the washer",
+            "say": "Take off the old washer. Put on a new one of the same size.",
+            "done": "The new washer is on."
+          },
+          {
+            "title": "Put it back and test",
+            "say": "Screw the valve top back in, but not too tight. Put the handle on and close the tap. Slowly open the valve below and check for drips.",
+            "done": "The tap does not drip."
+          }
+        ],
+        "note": "If it still drips, the seat inside the tap may be damaged. Call a plumber or tell your landlord.",
+        "sources": [
+          {
+            "title": "Places for People: repair a dripping tap",
+            "url": "https://www.placesforpeople.co.uk/helpful-guides-tips/my-place-blog/how-to-repair-a-dripping-tap/"
+          },
+          {
+            "title": "Victorian Plumbing: change a tap washer",
+            "url": "https://www.victorianplumbing.co.uk/bathroom-ideas-and-inspiration/how-to-change-a-tap-washer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-hang-a-shelf",
+    "title": "Hang a shelf",
+    "films": [
+      {
+        "name": "hang-a-shelf",
+        "title": "Hang a shelf",
+        "source": "film4/seite/film.mp4",
+        "line": "Check the wall before you drill.",
+        "alt": "A woman checks a brick wall with a cable detector, drills a hole and puts up a shelf on a bracket.",
+        "care": [
+          "This class has no electric or gas repairs. Do not work on them.",
+          "Check the wall with a cable detector before you drill. Cables and pipes can be hidden in it.",
+          "If you are not sure, do not drill. Ask an electrician.",
+          "Do not drill straight above or below a socket or switch, or level with it at the side. Other places are not safe just because of this: always check.",
+          "Wear safety glasses. Do not wear gloves while you use a drill. Tie back long hair and wear close-fitting clothes.",
+          "If you rent and are not sure, ask your landlord first."
+        ],
+        "description": "This shows a shelf on brackets on a brick wall. Other walls, such as plasterboard, need other wall plugs.",
+        "steps": [
+          {
+            "title": "Check the wall",
+            "say": "Scan the wall for cables and pipes. Mark the holes with a pencil and a spirit level.",
+            "done": "The marks are level and away from the cable."
+          },
+          {
+            "title": "Drill the hole",
+            "say": "Use a drill bit as wide as the plug. The pack says which. Drill one centimetre deeper than the plug. For hollow brick, drill without hammer action. For solid brick, use hammer action.",
+            "done": "The hole is deeper than the plug is long."
+          },
+          {
+            "title": "Push in the plug",
+            "say": "Vacuum out the dust. Push the plug past the plaster, into the brick.",
+            "done": "The plug sits in the brick, not in the plaster."
+          },
+          {
+            "title": "Screw on the bracket",
+            "say": "Hold the bracket on the wall and drive the screw into the plug. The plug spreads and grips the brick.",
+            "done": "The bracket sits tight against the wall."
+          },
+          {
+            "title": "Put on the board",
+            "say": "Lay the board on both brackets. Check it with the spirit level. Keep to the load on the package.",
+            "done": "The bubble is in the middle."
+          }
+        ],
+        "note": "A shelf needs more than one hole. Make every hole the same way.",
+        "sources": [
+          {
+            "title": "Toolstation: how to fit wall plugs",
+            "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-fit-wall-plugs"
+          },
+          {
+            "title": "Homebuilding: avoid drilling into wires",
+            "url": "https://www.homebuilding.co.uk/advice/how-to-avoid-drilling-into-wires"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-renew-a-silicone-joint",
+    "title": "Renew a silicone joint",
+    "films": [
+      {
+        "name": "renew-a-silicone-joint",
+        "title": "Renew a silicone joint",
+        "source": "film5/seite/film.mp4",
+        "line": "Water can get behind a cracked or loose joint.",
+        "alt": "A woman cuts out an old silicone joint beside a sink and fills in a new one.",
+        "care": [
+          "This class has no electric or gas repairs. Do not work on them.",
+          "Open a window and let fresh air in.",
+          "Wear gloves. Keep silicone out of your eyes. If it gets on your skin or in your eyes, rinse it off.",
+          "Is there mould or a damp wall? Tell your landlord at once, best in writing.",
+          "If you rent and are not sure, ask your landlord first."
+        ],
+        "description": "Damp and mould can follow when water gets behind a joint. Use sanitary silicone in a bathroom. Natural stone needs a special silicone.",
+        "steps": [
+          {
+            "title": "Cut out the old joint",
+            "say": "Wear gloves. Cut out all of the old silicone and scrape off what is left. New silicone does not stick well to old bits.",
+            "done": "The gap is open and empty."
+          },
+          {
+            "title": "Clean and dry the gap",
+            "say": "Wipe away dirt and grease. Then dry the gap well.",
+            "done": "The gap is clean and dry."
+          },
+          {
+            "title": "Fill the gap",
+            "say": "Open a window. Cut the nozzle at a slant. Fill the gap in one steady line. Use silicone made for bathrooms.",
+            "done": "The line has no holes."
+          },
+          {
+            "title": "Smooth the joint",
+            "say": "Smooth it right away with one long pull, with a tool or a finger, as the tube says.",
+            "done": "The joint touches the wall and the basin."
+          },
+          {
+            "title": "Keep it dry",
+            "say": "Keep the joint dry until it is hard. The tube says how long.",
+            "done": "The water stays in front."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Toolstation: remove silicone sealant",
+            "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-remove-silicone-sealant"
+          },
+          {
+            "title": "This Old House: how to caulk a bathtub",
+            "url": "https://www.thisoldhouse.com/bathrooms/how-to-caulk-a-bathtub"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "You are not sure if a cable runs behind the spot. What do you do?",
+    "options": [
+      "Do not drill, ask an electrician",
+      "Drill a hand's width to the side",
+      "Drill a short test hole there first",
+      "Drill there if no socket is near"
+    ],
+    "correctIndex": 0,
+    "explanation": "A cable can run where you do not expect it."
+  },
+  {
+    "kind": "Final",
+    "questionText": "What do you NOT wear while you use a drill?",
+    "options": [
+      "Safety glasses",
+      "Close-fitting clothes",
+      "Work gloves of any kind",
+      "A band for long hair"
+    ],
+    "correctIndex": 2,
+    "explanation": "A turning drill can catch a glove and pull your hand in."
+  },
+  {
+    "kind": "Final",
+    "questionText": "Which drill bit do you take?",
+    "options": [
+      "The size of the screw head",
+      "The size written on the plug pack",
+      "Any bit that is longer than the plug",
+      "A bit much wider than the plug"
+    ],
+    "correctIndex": 1,
+    "explanation": "The plug must grip the sides of the hole."
+  },
+  {
+    "kind": "Final",
+    "questionText": "The brick wall has plaster on it. Where must the plug sit?",
+    "options": [
+      "Only in the layer of plaster",
+      "Flush with the plaster surface",
+      "Half in brick, half in plaster",
+      "In the brick behind the plaster"
+    ],
+    "correctIndex": 3,
+    "explanation": "The plug belongs in the masonry. The screw must be longer for this."
+  }
+]

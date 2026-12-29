@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "Which sign points to air in a radiator?",
+    "options": [
+      "The bottom is cold, the top warm",
+      "The top is cold, the bottom warm",
+      "The whole radiator is very hot",
+      "The wall behind it feels warm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Air collects at the top."
+  },
+  {
+    "kind": "Final",
+    "questionText": "Why do you let the radiator cool down first?",
+    "options": [
+      "The air can only leave then",
+      "The key only fits when cold",
+      "The vent is locked when warm",
+      "The water can be very hot"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hot water can come out of the vent and scald you."
+  },
+  {
+    "kind": "Final",
+    "questionText": "How far do you open the vent screw?",
+    "options": [
+      "Half a turn at most",
+      "Until it comes out",
+      "Two or more turns",
+      "As far as it goes"
+    ],
+    "correctIndex": 0,
+    "explanation": "A screw that is too far out lets water spray."
+  },
+  {
+    "kind": "Final",
+    "questionText": "After bleeding, the system pressure may be low. What do you do?",
+    "options": [
+      "Refill the system yourself",
+      "Open the vent once more",
+      "Tell your landlord about it",
+      "Switch off the pump yourself"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pressure and refilling are a job for the landlord."
+  }
+]
